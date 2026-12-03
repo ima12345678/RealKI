@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REAL?</title>
+<title>REAL</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
@@ -41,11 +41,14 @@ img{max-width:100%;display:block}
 .hd .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font:760 22px 'Archivo';font-stretch:72%;text-decoration:none;border:0;background:none;padding:0}
 .brand svg{width:28px;height:28px}
+.brand svg.logo{width:auto;height:28px}
+.brand .ft{transition:transform .25s ease}
+.brand:hover .ft,.brand:focus-visible .ft{transform:translateX(4px)}
 .nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 .nav button{border:0;background:none;padding:10px 12px;min-height:44px;font-weight:600;border-radius:8px;color:var(--mut)}
 .nav button:hover{color:var(--ink)}
 .nav button[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink);border-radius:0}
-@media(max-width:640px){.nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.nav button{flex:none}}
+@media(max-width:640px){.hd .wrap{padding-top:12px;gap:8px}.nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.nav button{flex:none}}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:650;font-size:16px;text-decoration:none}
 .btn:hover{opacity:.9}
@@ -201,10 +204,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-off
 </style>
 </head>
 <body>
-<header class="hd"><div class="wrap"><button class="brand" data-go="start" aria-label="Echt oder KI? Startseite"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="11" cy="14" r="8.5" fill="none" stroke="var(--echt)" stroke-width="2.4"/><g stroke="var(--ki)" stroke-width="2.4" stroke-linecap="round"><path d="M19 6v16M11 14h16M13.3 8.3l11.4 11.4M24.7 8.3L13.3 19.7"/></g></svg>Echt oder KI?</button>
+<header class="hd"><div class="wrap"><button class="brand" data-go="start" aria-label="REAL – Startseite"><svg class="logo" viewBox="0 0 160 40" aria-hidden="true"><circle cx="17" cy="20" r="14" fill="none" stroke="var(--echt)" stroke-width="4.5"/><path d="M31 8V32M19 20H43M22.5 11.5L39.5 28.5M39.5 11.5L22.5 28.5" fill="none" stroke="var(--bg)" stroke-width="9"/><path d="M31 8V32M19 20H43M22.5 11.5L39.5 28.5M39.5 11.5L22.5 28.5" fill="none" stroke="var(--ki)" stroke-width="4.5" stroke-linecap="square"/><g transform="translate(62 0)" fill="none" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter"><path stroke="currentColor" d="M2 34V6H11A7 7 0 0 1 11 20H2M10 20L18 34M44 6H28V34H44M28 20H41M52.5 34L59.5 6H64.5L71.5 34M55.8 24H68.2"/><path stroke="var(--ki)" d="M80 6V34"/><path class="ft" stroke="var(--echt)" d="M87 34H96"/></g></svg></button>
 <nav class="nav" aria-label="Hauptmenü"><button data-go="start">Spielen</button><button data-go="auswertung">Auswertung</button><button data-go="erkennen">Erkennen</button><button data-go="verwalten">Verwalten</button></nav></div></header>
 <main id="main" class="wrap"></main>
-<footer class="foot"><div class="wrap"><span>Echt oder KI? Ein Projekt im Modul Interaktionsdesign</span><span id="fstat"></span></div></footer>
+<footer class="foot"><div class="wrap"><span>REAL – ein Projekt im Modul Interaktionsdesign</span><span id="fstat"></span></div></footer>
 <div id="ovw"></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
